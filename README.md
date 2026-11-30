@@ -40,6 +40,8 @@ The main analysis uses the survey waves 2005, 2010, 2015 and 2020. Imputed rent 
 - By Euclidean distance of the spending shares, the countries closest to Bulgaria in 2020 were Lithuania, Serbia and Poland.
 - The food share falls as GDP per capita rises, consistent with Engel's law (elasticity -0.71 in the log-log model).
 - Bulgaria's food share is above the model prediction in all four waves.
+- K-means (k = 3) places Bulgaria in a group of 11 mainly Central, Eastern and Southern European countries; the cluster structure is weak (silhouette 0.23).
+- The gap between Bulgaria and the Engel curve is much smaller (about 1-2 instead of 3-7 percentage points) when imputed rent is included.
 
 These results describe country-level associations, not causal effects.
 
