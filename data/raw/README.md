@@ -9,4 +9,4 @@ Original files, exactly as downloaded. They are never modified.
 
 Sources:
 - Eurostat (online data code: hbs_str_t211), Household Budget Survey, structure of consumption expenditure, https://ec.europa.eu/eurostat/databrowser/view/hbs_str_t211/default/table. Licence: CC BY 4.0 (Eurostat reuse policy).
-- World Bank, World Development Indicators, GDP per capita, PPP (constant 2021 international $),
+- World Bank, World Development Indicators, GDP per capita, PPP (constant 2021 international $), https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD. Licence: CC BY 4.0.
