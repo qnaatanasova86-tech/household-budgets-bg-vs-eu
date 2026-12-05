@@ -27,12 +27,18 @@ The main analysis uses the survey waves 2005, 2010, 2015 and 2020. Imputed rent 
 
 ## Methods
 
-- Data cleaning, validation and merging by country and year
-- Exploratory data analysis
-- Euclidean distance between spending profiles
-- K-means clustering and PCA
-- OLS regression (semi-log and log-log) with standard errors clustered by country
+## Methods
 
+- Data cleaning, validation and merging by country and year
+- Exploratory data analysis (EDA)
+- Euclidean distance between spending profiles
+- K-means clustering and principal component analysis (PCA)
+- Semi-log and log-log OLS regression with standard errors clustered by country
+- Panel regression with country and year fixed effects
+- Balanced-panel robustness check
+- Residual diagnostics and sensitivity analysis for imputed rent
+
+  
 ## Main Results
 
 - Bulgaria's food share (excluding imputed rent) fell from 40.3% in 2005 to 31.4% in 2020.
