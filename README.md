@@ -25,7 +25,6 @@ This project examines how households in Bulgaria allocate their budgets across t
 
 The main analysis uses the survey waves 2005, 2010, 2015 and 2020. Imputed rent is removed from both housing and total expenditure to make the countries more comparable. Details on the raw files are in [`data/raw/README.md`](data/raw/README.md).
 
-## Methods
 
 ## Methods
 
@@ -38,8 +37,6 @@ The main analysis uses the survey waves 2005, 2010, 2015 and 2020. Imputed rent 
 - Balanced-panel robustness check
 - Residual diagnostics and sensitivity analysis for imputed rent
 
-  
-## Main Results
 
 ## Main Results
 
