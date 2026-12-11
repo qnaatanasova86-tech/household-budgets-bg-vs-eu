@@ -40,11 +40,19 @@ The main analysis uses the survey waves 2005, 2010, 2015 and 2020. Imputed rent 
 
 ## Main Results
 
-- The food share falls as GDP per capita rises, consistent with Engel's law (log-log elasticity: -0.70).
-- Country and year fixed-effects regression confirms a negative within-country association (coefficient: -11.97; cluster-robust standard error: 3.19). The balanced-panel estimate is very similar (-11.92).
-- Bulgaria's food share is above the baseline OLS model prediction in all four waves.
-- The gap between Bulgaria and the Engel curve is much smaller (about 1-2 instead of 3-7 percentage points) when imputed rent is included.
+Shares are percentages of household consumption expenditure excluding imputed rent.
 
+**1. How does Bulgaria's spending structure differ from other countries?**
+In 2020 Bulgarian households spent 31.4% of their budget on food, against 21.3% on average in the other 27 countries. Bulgaria has the third-highest food share in the sample, after Montenegro (37.1%) and Serbia (34.3%), and the highest among the EU member states. Health (7.9% vs 4.5%) and alcohol and tobacco (5.2% vs 2.9%) also take a larger share, while transport (8.7% vs 13.9%), miscellaneous goods and services (4.7% vs 9.5%), recreation and culture (5.9% vs 7.6%) and furnishings (4.5% vs 6.1%) take a smaller one. Housing (16.5% vs 17.0%) and restaurants and hotels (5.7% vs 6.0%) are similar.
+
+**2. How has the structure changed between 2005 and 2020?**
+Bulgaria's food share fell from 40.3% to 31.4% while GDP per capita (PPP, constant 2021 international $) rose from about 17,700 to 28,500. The shares of health (5.5% to 7.9%), transport (6.4% to 8.7%), recreation and culture (3.7% to 5.9%) and restaurants and hotels (4.6% to 5.7%) increased, and the housing share stayed almost unchanged (16.4% to 16.5%). Bulgaria's food share is above the upper quartile of the countries in every wave, but the gap narrows.
+
+**3. Which countries are closest to Bulgaria?**
+By Euclidean distance between the 2020 spending profiles, the closest countries are Lithuania, Serbia and Poland, followed by Hungary and Italy. On standardised shares and on log-ratio coordinates, Serbia, Poland, Lithuania and Hungary remain the four closest. K-means (k = 3) places Bulgaria in a cluster of 11 mainly Central, Eastern and Southern European countries, but the silhouette score is low (0.225) and the partition is unstable under resampling (median adjusted Rand index 0.55), so the nearest-country ranking is the more reliable result. The first two principal components explain 58% of the variance, and PC1 is strongly correlated with ln(GDP per capita) (r = -0.85).
+
+**4. Does Engel's law hold, and how does Bulgaria compare?**
+Yes. The food share falls with GDP per capita: the semi-log slope is -15.4 percentage points per unit of ln(GDP) (R-squared 0.72) and the log-log elasticity is -0.70 (95% CI -0.83 to -0.57). With country and year fixed effects the slope is -11.97 (cluster-robust SE 3.19); the balanced-panel estimate is -11.92. Bulgaria's food share is above the fitted semi-log relationship in all four waves, by 3.4 to 7.4 percentage points; when imputed rent is included the gap shrinks to 1.2 to 2.2 points.
 ## Repository Structure
 
 ```
