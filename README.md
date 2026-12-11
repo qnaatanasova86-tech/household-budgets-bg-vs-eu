@@ -59,10 +59,11 @@ Yes. The food share falls with GDP per capita: the semi-log slope is -15.4 perce
 ```
 .
 ├── data/
-│   ├── raw/          # original downloaded files (never modified)
+│   ├── raw/          # original downloaded files (never modified), see data/raw/README.md
 │   └── processed/    # cleaned and merged data
 ├── notebooks/
 │   └── household_budgets_analysis.ipynb
+├── LICENSE
 ├── README.md
 └── requirements.txt
 ```
@@ -80,6 +81,8 @@ Then choose **Restart Kernel and Run All Cells**. The files in `data/processed/`
 
 ## Sources and Licences
 
-- Code: MIT Licence (see `LICENSE`). The data are not covered by it; they remain under the licences below.
+## Sources and Licences
+
+- Code: MIT Licence (see [`LICENSE`](LICENSE)). It covers the code and text of this repository, not the data, which remain under the licences below.
 - Eurostat, [`hbs_str_t211`](https://ec.europa.eu/eurostat/databrowser/view/hbs_str_t211/default/table), downloaded 15 November 2026. Licence: CC BY 4.0 (Eurostat reuse policy).
 - World Bank, World Development Indicators, [`NY.GDP.PCAP.PP.KD`](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD), downloaded 24 November 2026. Licence: CC BY 4.0.
