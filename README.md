@@ -53,7 +53,7 @@ Bulgaria's food share fell from 40.3% to 31.4% while GDP per capita (PPP, consta
 By Euclidean distance between the 2020 spending profiles, the closest countries are Lithuania, Serbia and Poland, followed by Hungary and Italy. On standardised shares and on log-ratio coordinates, Serbia, Poland, Lithuania and Hungary remain the four closest. K-means (k = 3) places Bulgaria in a cluster of 11 mainly Central, Eastern and Southern European countries, but the silhouette score is low (0.225) and the partition is unstable under resampling (median adjusted Rand index 0.55), so the nearest-country ranking is the more reliable result. The first two principal components explain 58% of the variance, and PC1 is strongly correlated with ln(GDP per capita) (r = -0.85).
 
 **4. Does Engel's law hold, and how does Bulgaria compare?**
-Yes. The food share falls with GDP per capita: the semi-log slope is -15.4 percentage points per unit of ln(GDP), i.e. about -10.7 points for each doubling of GDP per capita (R-squared 0.72), and the log-log elasticity is -0.70 (95% CI -0.83 to -0.57). With country and year fixed effects the slope is -11.97 percentage points per unit of ln(GDP) (about -8.3 points per doubling; cluster-robust SE 3.19); the balanced-panel estimate is -11.92.With country and year fixed effects the slope is -11.97 (cluster-robust SE 3.19); the balanced-panel estimate is -11.92. Bulgaria's food share is above the fitted semi-log relationship in all four waves, by 3.4 to 7.4 percentage points; when imputed rent is included the gap shrinks to 1.2 to 2.2 points.
+Yes. The food share falls with GDP per capita: the semi-log slope is -15.4 percentage points per unit of ln(GDP), i.e. about -10.7 points for each doubling of GDP per capita (R-squared 0.72), and the log-log elasticity is -0.70 (95% CI -0.83 to -0.57). With country and year fixed effects the slope is -11.97 percentage points per unit of ln(GDP) (about -8.3 points per doubling; cluster-robust SE 3.19); the balanced-panel estimate is -11.92. Bulgaria's food share is above the fitted semi-log relationship in all four waves, by 3.4 to 7.4 percentage points; when imputed rent is included the gap shrinks to 1.2 to 2.2 points.
 ## Repository Structure
 
 ```
@@ -79,7 +79,6 @@ jupyter notebook notebooks/household_budgets_analysis.ipynb
 
 Then choose **Restart Kernel and Run All Cells**. The files in `data/processed/` are recreated by the notebook.
 
-## Sources and Licences
 
 ## Sources and Licences
 
